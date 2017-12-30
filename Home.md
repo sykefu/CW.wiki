@@ -14,7 +14,7 @@ Welcome to the CW wiki!
 * Some achievements give bonus ? give new research ?
 
 ### To think about
-* when can you reincarnate ?
+* when can you reincarnate ? (wen u ded lul)
 
 
 ## To consider
