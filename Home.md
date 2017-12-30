@@ -15,7 +15,11 @@ Welcome to the CW wiki!
 
 ### To think about
 * when can you reincarnate ?
-* ...
+
+
+## To consider
+* make body training with a few stats (speed,strength,thoughness ?) and physical power equal to sum of all ?
+* Make adventuring actual fights with stats ?
 
 
 ## To do once most core functionality are done:
@@ -26,9 +30,7 @@ Welcome to the CW wiki!
 * ???
 * profit
 
-## To consider later:
 
-* Make adventuring actual fights with stats ?
 
 
 
