@@ -11,5 +11,7 @@ make it easy to create new upgrades.
 
 Have conditions to upgrades (i.e. another upgrade, maybe an achievement)
 
+might want to make achievements first since of previous point.
+
 # to define
 tresholds for upgrades.
