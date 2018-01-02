@@ -16,5 +16,5 @@ auto-balancing is likely easier to deal with.
 * discovery, will involve you discovering new maps or upgrades, may have to win a fight or just take time.
 
 # Future implementations ?
-* zones that restrict you to ki usage only ? (i.e. non-physical beings ?)
-* zones that restrict you to body stats only ? (i.e. martial arts tournament)
+* zones that restrict you to ki usage only ? (e.g. non-physical beings ?)
+* zones that restrict you to body stats only ? (e.g. martial arts tournament)
