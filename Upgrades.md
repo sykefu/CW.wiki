@@ -9,7 +9,7 @@ to unlock the 500 strength body upgrade you might have to unlock one at 250.
 # to do
 make it easy to create new upgrades.
 
-Have conditions to upgrades (i.e. another upgrade, maybe an achievement)
+Have conditions to upgrades (e.g. another upgrade, maybe an achievement)
 
 might want to make achievements first since of previous point.
 
